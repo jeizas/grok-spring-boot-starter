@@ -1,0 +1,17 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+
+spring:
+  application:
+    name: grok-spring-boot-example
+  main:
+    web-application-type: servlet
+
+grok:
+  api-key: ${GROK_API_KEY:${XAI_API_KEY:}}
+  base-url: https://api.x.ai/v1
+  model: grok-4.7
+  connect-timeout: 10s
+  read-timeout: 120s
+  max-retries: 2

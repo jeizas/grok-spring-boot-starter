@@ -1,0 +1,3 @@
+grok-spring-boot-starter
+This artifact exists so applications can depend on one module.
+Implementation lives in grok-spring-boot-autoconfigure.
